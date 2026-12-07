@@ -1,5 +1,7 @@
 # Lending Club Application Scorecard (Consumer PD Model)
 
+🔗 **[Interactive Dashboard](http://localhost:8501)** *(Localhost — requires running `streamlit run app.py`)*
+
 An interpretable, bank-grade **Probability of Default (PD) Application Scorecard** built on **618,584 matured 36-month Lending Club consumer loans (2007–2015)**. Designed around regulatory model-risk standards (SR 11-7), the pipeline combines **DuckDB SQL** cohort filtering, manual monotonic **Weight of Evidence (WoE)** binning, **Statsmodels** logistic regression, **PDO points scaling**, **Out-of-Time (OOT) validation**, an **Excel approval cut-off policy**, and an **interactive local scoring interface**.
 
 ---
@@ -48,7 +50,7 @@ Every candidate feature was transformed using a custom fine-to-coarse monotonic 
 Log-odds from the logistic regression were mapped linearly to a production points table ($\text{Base} = 544$, $\text{PDO} = 20$) where every **+20 points cuts default odds in half**:
 
 | Score Cut-Off (`>=`) | Approved Loans | Approval Rate | Approved Bad Rate | Rejected Bad Rate | Bad Rate Reduction | Defaults Avoided |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **525** | 411,602 | 92.37% | 13.18% | 30.01% | -1.28 pp | 15.83% |
 | **530** | 388,037 | 87.08% | 12.47% | 27.92% | -2.00 pp | 24.94% |
 | **535 (Recommended)** | **356,261** | **79.95%** | **11.59%** | **25.94%** | **-2.88 pp** | **35.96%** |
@@ -67,7 +69,7 @@ Log-odds from the logistic regression were mapped linearly to a production point
 
 ## Interactive Scorecard Interface
 
-An interactive local web interface lets users input borrower application attributes (FICO score, annual income, loan amount, DTI, interest rate, revolving utilization, inquiries, and loan purpose) to compute real-time attribute-wise credit score points, default probability (PD), and automated approval cut-off decisions (`Score >= 535`).
+Launch the **[Interactive Dashboard](http://localhost:8501)** locally to input borrower application attributes (FICO score, annual income, loan amount, DTI, interest rate, revolving utilization, inquiries, and loan purpose) and compute real-time attribute-wise credit score points, default probability (PD), and automated approval cut-off decisions (`Score >= 535`).
 
 ### Run Locally
 ```bash
