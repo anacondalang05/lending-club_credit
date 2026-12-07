@@ -1,6 +1,6 @@
 # Lending Club Application Scorecard (Consumer PD Model)
 
-An interpretable, bank-grade **Probability of Default (PD) Application Scorecard** built on **618,584 matured 36-month Lending Club consumer loans (2007–2015)**. Designed around regulatory model-risk standards (SR 11-7), the pipeline combines **DuckDB SQL** cohort filtering, manual monotonic **Weight of Evidence (WoE)** binning, **Statsmodels** logistic regression, **PDO points scaling**, **Out-of-Time (OOT) validation**, and an **Excel approval cut-off policy**.
+An interpretable, bank-grade **Probability of Default (PD) Application Scorecard** built on **618,584 matured 36-month Lending Club consumer loans (2007–2015)**. Designed around regulatory model-risk standards (SR 11-7), the pipeline combines **DuckDB SQL** cohort filtering, manual monotonic **Weight of Evidence (WoE)** binning, **Statsmodels** logistic regression, **PDO points scaling**, **Out-of-Time (OOT) validation**, an **Excel approval cut-off policy**, and an **interactive local scoring interface**.
 
 ---
 
@@ -65,7 +65,18 @@ Log-odds from the logistic regression were mapped linearly to a production point
 
 ---
 
-## Tech Stack
-* **Data Engineering & Querying:** Python, SQL (DuckDB), Pandas, NumPy
-* **Statistical Modeling & Binning:** Statsmodels (`Logit`), OptBinning, Scikit-Learn
-* **Policy Simulation & Reporting:** MS Excel (Cut-Off Sensitivity & Trade-Off Tables), Matplotlib
+## Interactive Scorecard Interface
+
+An interactive local web interface lets users input borrower application attributes (FICO score, annual income, loan amount, DTI, interest rate, revolving utilization, inquiries, and loan purpose) to compute real-time attribute-wise credit score points, default probability (PD), and automated approval cut-off decisions (`Score >= 535`).
+
+### Run Locally
+```bash
+# 1. Clone the repository
+git clone [https://github.com/anacondalang05/lending-club_credit.git](https://github.com/anacondalang05/lending-club_credit.git)
+cd lending-club_credit
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Launch the local interface
+streamlit run app.py
