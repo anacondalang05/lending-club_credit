@@ -1,0 +1,35 @@
+{
+  "final_features": [
+    "int_rate",
+    "fico_mid",
+    "annual_inc",
+    "loan_to_income",
+    "dti",
+    "revol_util",
+    "inq_last_6mths",
+    "home_ownership_clean",
+    "purpose",
+    "open_to_total_acc"
+  ],
+  "borrower_only_features": [
+    "fico_mid",
+    "annual_inc",
+    "loan_to_income",
+    "dti",
+    "revol_util",
+    "inq_last_6mths",
+    "home_ownership_clean",
+    "purpose",
+    "open_to_total_acc"
+  ],
+  "pdo": 20.0,
+  "target_score": 600.0,
+  "target_odds": 50.0,
+  "factor": 28.85390081777927,
+  "offset": 487.1228762045055,
+  "beta_0": -1.9544409444973814,
+  "base_points_exact": 543.5161213712397,
+  "base_points_int": 544,
+  "dev_rows": 172988,
+  "oot_rows": 445596
+}
