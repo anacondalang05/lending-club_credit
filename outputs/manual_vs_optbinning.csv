@@ -1,0 +1,14 @@
+variable,manual_bins,optbin_bins,manual_iv,optbin_iv,iv_diff,optbin_status
+int_rate,8,12,0.2423,0.2557,0.0134,OPTIMAL
+fico_mid,8,13,0.1367,0.1432,0.0065,OPTIMAL
+annual_inc,8,13,0.0883,0.0924,0.0041,OPTIMAL
+loan_to_income,8,9,0.0444,0.0461,0.0017,OPTIMAL
+dti,8,11,0.0383,0.0398,0.0015,OPTIMAL
+revol_util,9,13,0.0376,0.0396,0.002,OPTIMAL
+inq_last_6mths,4,4,0.0311,0.0311,0.0,OPTIMAL
+home_ownership_clean,3,3,0.0294,0.0294,-0.0,OPTIMAL
+purpose,5,4,0.029,0.0272,-0.0018,OPTIMAL
+open_to_total_acc,6,11,0.0214,0.0227,0.0013,OPTIMAL
+closed_acc,6,9,0.0206,0.0213,0.0007,OPTIMAL
+credit_history_months,6,12,0.0161,0.0191,0.003,OPTIMAL
+emp_length_yrs,3,5,0.0124,0.0125,0.0001,OPTIMAL

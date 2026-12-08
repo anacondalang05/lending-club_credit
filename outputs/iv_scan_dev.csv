@@ -1,0 +1,28 @@
+variable,type,pricing_output,n_bins,iv_dev,edges
+int_rate,numeric,True,10,0.2479,"['-inf', 7.62, 8.9, 10.64, 11.71, 12.73, 13.67, 14.61, 16.2, 18.25, 'inf']"
+grade,categorical,True,7,0.2278,categorical
+fico_mid,numeric,False,10,0.14,"['-inf', 667.0, 672.0, 682.0, 687.0, 697.0, 702.0, 712.0, 727.0, 747.0, 'inf']"
+annual_inc,numeric,False,10,0.0898,"['-inf', 31000.0, 39000.0, 45000.0, 52000.0, 60000.0, 67800.0, 78000.0, 90000.0, 115000.0, 'inf']"
+loan_to_income,numeric,False,8,0.0437,"['-inf', 0.069, 0.1272, 0.1538, 0.18, 0.2429, 0.285, 0.3396, 'inf']"
+dti,numeric,False,10,0.0385,"['-inf', 6.18, 9.11, 11.49, 13.64, 15.74, 17.92, 20.26, 22.9, 26.51, 'inf']"
+revol_util,numeric,False,11,0.038,"['-inf', 20.9, 33.7, 43.0, 50.8, 57.9, 64.7, 71.5, 78.94, 87.3, 'inf']"
+purpose,categorical,False,14,0.0314,categorical
+home_ownership_clean,categorical,False,4,0.0294,categorical
+inq_last_6mths,numeric,False,3,0.0224,"['-inf', 1.0, 2.0, 'inf']"
+open_to_total_acc,numeric,False,8,0.0219,"['-inf', 0.3846, 0.4286, 0.4706, 0.5185, 0.5714, 0.6364, 0.7391, 'inf']"
+closed_acc,numeric,False,9,0.0206,"['-inf', 3.0, 5.0, 7.0, 9.0, 11.0, 14.0, 16.0, 20.0, 'inf']"
+credit_history_months,numeric,False,9,0.0181,"['-inf', 83.0, 131.0, 147.0, 163.0, 182.0, 207.0, 239.0, 295.0, 'inf']"
+revol_bal_to_inc,numeric,False,10,0.0136,"['-inf', 0.0527, 0.0919, 0.1248, 0.1577, 0.1919, 0.2305, 0.2774, 0.3397, 0.4435, 'inf']"
+emp_length_yrs,numeric,False,5,0.0124,"['-inf', 1.0, 7.0, 9.0, 'inf']"
+total_acc,numeric,False,9,0.0115,"['-inf', 10.0, 14.0, 17.0, 19.0, 22.0, 25.0, 32.0, 39.0, 'inf']"
+revol_bal,numeric,False,6,0.0103,"['-inf', 10929.0, 13358.0, 16550.0, 21135.0, 29263.0, 'inf']"
+loan_amnt,numeric,False,6,0.0044,"['-inf', 4000.0, 10000.0, 12000.0, 14825.0, 17500.0, 'inf']"
+verification_status,categorical,False,3,0.0016,categorical
+installment,numeric,True,3,0.0011,"['-inf', 396.92, 578.37, 'inf']"
+initial_list_status,categorical,False,2,0.0006,categorical
+mths_since_last_delinq,numeric,False,4,0.0006,"['-inf', 9.0, 20.0, 'inf']"
+pub_rec,numeric,False,2,0.0006,"['-inf', 0.0, 'inf']"
+pub_rec_bankruptcies,numeric,False,2,0.0005,"['-inf', 0.0, 'inf']"
+delinq_2yrs,numeric,False,2,0.0004,"['-inf', 1.0, 'inf']"
+open_acc,numeric,False,2,0.0003,"['-inf', 5.0, 'inf']"
+collections_12_mths_ex_med,numeric,False,3,0.0001,"['-inf', 0.0, 'inf']"
