@@ -1,8 +1,8 @@
 # Lending Club Application Scorecard (Consumer PD Model)
 
-🔗 **[Interactive Dashboard](http://localhost:8501)** *(Localhost — requires running `streamlit run app.py`)*
+🔗 **[Live Interactive Dashboard](https://lending-clubcredit-7vv7e7xbtwymfffiqhg5jn.streamlit.app/)**
 
-An interpretable, bank-grade **Probability of Default (PD) Application Scorecard** built on **618,584 matured 36-month Lending Club consumer loans (2007–2015)**. Designed around regulatory model-risk standards (SR 11-7), the pipeline combines **DuckDB SQL** cohort filtering, manual monotonic **Weight of Evidence (WoE)** binning, **Statsmodels** logistic regression, **PDO points scaling**, **Out-of-Time (OOT) validation**, an **Excel approval cut-off policy**, and an **interactive local scoring interface**.
+An interpretable, bank-grade **Probability of Default (PD) Application Scorecard** built on **618,584 matured 36-month Lending Club consumer loans (2007–2015)**. Designed around regulatory model-risk standards (SR 11-7), the pipeline combines **DuckDB SQL** cohort filtering, manual monotonic **Weight of Evidence (WoE)** binning, **Statsmodels** logistic regression, **PDO points scaling**, **Out-of-Time (OOT) validation**, an **Excel approval cut-off policy**, and a **live Streamlit scoring application**.
 
 ---
 
@@ -67,9 +67,9 @@ Log-odds from the logistic regression were mapped linearly to a production point
 
 ---
 
-## Interactive Scorecard Interface
+## Interactive Scorecard Dashboard
 
-Launch the **[Interactive Dashboard](http://localhost:8501)** locally to input borrower application attributes (FICO score, annual income, loan amount, DTI, interest rate, revolving utilization, inquiries, and loan purpose) and compute real-time attribute-wise credit score points, default probability (PD), and automated approval cut-off decisions (`Score >= 535`).
+Explore the **[Live Interactive Dashboard](https://lending-clubcredit-7vv7e7xbtwymfffiqhg5jn.streamlit.app/)** directly in your browser to input borrower application attributes (FICO score, annual income, loan amount, DTI, interest rate, revolving utilization, inquiries, and loan purpose) and inspect real-time attribute-wise credit score points, default probability (PD), model validation metrics, and automated approval cut-off decisions (`Score >= 535`).
 
 ### Run Locally
 ```bash
@@ -80,5 +80,5 @@ cd lending-club_credit
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Launch the local interface
+# 3. Launch the Streamlit app
 streamlit run app.py
